@@ -1,0 +1,22 @@
+/* Estilos globales de Fuchebol Champagne (paleta según la guía de estilos, apartado 4) */
+:root {
+  --color-primario: #1b7f3b;        /* verde esperanza */
+  --color-primario-oscuro: #0f4d24;
+  --color-primario-claro: #e6f4ea;
+  --color-acento: #e9c46a;          /* toque champagne */
+  --color-texto: #1d2b22;
+  --color-texto-suave: #5b6b60;
+  --color-fondo: #f6faf7;
+  --color-blanco: #ffffff;
+  --radio: 14px;
+  --fuente: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  font-family: var(--fuente);
+  color: var(--color-texto);
+  background: var(--color-fondo);
+}

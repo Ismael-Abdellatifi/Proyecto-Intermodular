@@ -1,0 +1,17 @@
+.cabecera {
+  background: var(--color-primario);
+  color: var(--color-blanco);
+  padding: 0.9rem 1.25rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.cabecera__marca {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  max-width: 960px;
+  margin: 0 auto;
+  font-size: 1.25rem;
+}
+
+.cabecera__nombre strong { color: var(--color-acento); }

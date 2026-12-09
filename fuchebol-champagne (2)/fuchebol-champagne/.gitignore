@@ -1,0 +1,23 @@
+# Reglas generales del repositorio.
+# Cada parte tiene además su propio .gitignore (frontend/.gitignore y backend/.gitignore).
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Dependencias y compilados
+node_modules/
+target/
+dist/
+
+# IDEs
+.idea/
+*.iml
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
