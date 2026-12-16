@@ -1,0 +1,19 @@
+# Credenciales (nunca se suben)
+.env
+
+# Compilación de Maven
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
