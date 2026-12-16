@@ -4,6 +4,8 @@ import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
 
+import java.math.BigDecimal;
+
 @Entity
 @Table(name = "producto")
 @Getter
@@ -25,6 +27,15 @@ public class Producto {
     @Column(columnDefinition = "TEXT")
     private String descripcion;
 
+    // Precio en dinero real. El usuario Base paga este precio completo
+    @Column(nullable = false, precision = 8, scale = 2)
+    private BigDecimal precioEuros;
+
+    // Porcentaje de descuento (0-100) sobre precioEuros para usuarios Premium
+    @Column(nullable = false)
+    private Integer descuentoPremium = 0;
+
+    // Precio si se canjea con monedas (cualquier usuario)
     @Column(nullable = false)
     private Integer precioMonedas;
 

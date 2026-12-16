@@ -38,8 +38,15 @@ public class Usuario {
     @Column(nullable = false, length = 10)
     private Rol rol;
 
+    // Monedas conseguidas gratis (bono de registro, apuestas acertadas).
+    // Sirven para apostar y para canjear en la tienda
     @Column(nullable = false)
-    private Integer saldoMonedas = 0;
+    private Integer saldoMonedasGanadas = 0;
+
+    // Monedas compradas con dinero real. Solo sirven para canjear en la tienda,
+    // nunca para apostar
+    @Column(nullable = false)
+    private Integer saldoMonedasCompradas = 0;
 
     // Equipo favorito (opcional)
     @ManyToOne
